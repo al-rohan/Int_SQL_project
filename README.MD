@@ -24,7 +24,7 @@ The analysis is structured around answering three high-impact business questions
 
 ### 1. Customer Segmentation
 
-**🖥️ Query:** [1_customer_segmentation.sql](project\1_customer_segmentation.sql)
+**🖥️ Query:** [1_customer_segmentation.sql](project/1_customer_segmentation.sql)
 
 * Categorized the customer base into High, Medium, and Low-value tiers based on total lifetime value (LTV).
 * Aggregated overall revenue contributions and user counts for each distinct segment.
@@ -32,7 +32,7 @@ The analysis is structured around answering three high-impact business questions
 
 **📈 Visualization:**
 
-![Customer Segmentation](assets\1_customer_segmentation.png)
+![Customer Segmentation](assets/1_customer_segmentation.png)
 
 📊 **Key Findings:**
 * **High Value:** Just 12,372 customers drive a massive **65.6%** of total revenue ($135.4M).
@@ -48,7 +48,7 @@ The analysis is structured around answering three high-impact business questions
 
 ### 2. Cohort Performance Analysis
 
-**🖥️ Query:** [2_cohort_analysis.sql](project\2_cohort_revenue_analysis.sql)
+**🖥️ Query:** [2_cohort_analysis.sql](project/2_cohort_revenue_analysis.sql)
 
 * Grouped customers into historical cohorts based on the year of their first purchase (2015–2024).
 * Tracked the scale of acquisition by calculating total unique customers acquired each year.
@@ -56,7 +56,7 @@ The analysis is structured around answering three high-impact business questions
 
 **📈 Visualization:**
 
-![Cohort Performance](assets\2_cohort_analysis.png)
+![Cohort Performance](assets/2_cohort_analysis.png)
 
 📊 **Key Findings:**
 * **Acquisition Peak & Crash:** Customer acquisition peaked sharply in 2022 with **9,010** new customers, but experienced a drastic decline through 2023 down to a low of **1,402** in 2024.
@@ -72,7 +72,7 @@ The analysis is structured around answering three high-impact business questions
 
 ### 3. Customer Retention & Churn Analysis
 
-**🖥️ Query:** [3_retention_analysis.sql](project\3_customer_retention.sql)
+**🖥️ Query:** [3_retention_analysis.sql](project/3_customer_retention.sql)
 
 * Analyzed historical customer cohorts to track the long-term ratio of active versus churned users.
 * Calculated exact volume and percentage metrics for churned segments within each registration year.
@@ -80,7 +80,7 @@ The analysis is structured around answering three high-impact business questions
 
 **📈 Visualization:**
 
-![Customer Retention and Churn](assets\3_customer_retention.png)
+![Customer Retention and Churn](assets/3_customer_retention.png)
 
 📊 **Key Findings:**
 * **Systemic Retention Deficit:** Churn rates are critically high and flat across all historical groups, consistently hovering between **90% and 92%** regardless of the cohort year.
